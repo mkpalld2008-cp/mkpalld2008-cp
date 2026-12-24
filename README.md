@@ -1,6 +1,6 @@
-Hi, I'm Chetan Pandey 👋
+# Hi, I'm Chetan Pandey 👋
 
-# B.Tech Student | Developer | Open Source Contributor
+ B.Tech Student | Developer | Open Source Contributor
 
 I am a first-year B.Tech student at NIAT, passionate about building practical applications, exploring Artificial Intelligence, participating in hackathons and contributing to open-source projects.
 
